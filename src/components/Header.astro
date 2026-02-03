@@ -1,53 +1,119 @@
 ---
-import { Menu, X } from 'lucide-react';
+import { Menu, ChevronDown } from 'lucide-react';
 
 const navItems = [
   { name: 'Beranda', href: '/' },
-  { name: 'Skema Sertifikasi', href: '/skema' },
-  { name: 'Prosedur', href: '/prosedur' },
-  { name: 'Verifikasi', href: '/verifikasi' },
-  { name: 'Tentang', href: '/tentang' },
+  { 
+    name: 'Tentang ITC', 
+    href: '/tentang',
+    children: [
+      { name: 'Profil & Sejarah', href: '/tentang#profil' },
+      { name: 'Visi & Misi', href: '/tentang#visi-misi' },
+      { name: 'Struktur Organisasi', href: '/tentang#struktur' },
+    ]
+  },
+  { 
+    name: 'Layanan Utama', 
+    href: '/layanan',
+    children: [
+      { name: 'Riset & Kajian Inklusif', href: '/layanan#riset' },
+      { name: 'Rekayasa Teknologi', href: '/layanan#rekayasa' },
+      { name: 'Inkubasi Startup', href: '/layanan#inkubasi' },
+      { name: 'Sustainability Service', href: '/layanan#sustainability' },
+    ]
+  },
+  { 
+    name: 'Program & Inovasi', 
+    href: '/program',
+    children: [
+      { name: 'Manajemen Limbah', href: '/program#waste-management' },
+      { name: 'Pelatihan & Edukasi', href: '/program#pelatihan' },
+      { name: 'Beasiswa', href: '/program#beasiswa' },
+    ]
+  },
+  { 
+    name: 'Produk & Bisnis', 
+    href: '/produk',
+    children: [
+      { name: 'Produk Olahan', href: '/produk#olahan' },
+      { name: 'Layanan Industri (B2B)', href: '/produk#b2b' },
+    ]
+  },
   { name: 'Berita', href: '/blog' },
+  { name: 'Kontak', href: '/kontak' },
 ];
 ---
 
 <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
   <div class="container mx-auto px-4 md:px-6">
     <div class="flex items-center justify-between h-16">
-      <!-- Logo -->
-      <a href="/" class="flex items-center gap-2 group">
-        <div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white font-bold group-hover:scale-105 transition-transform">
-          LSP
+      <!-- Logo ITC & UNU Pasuruan -->
+      <a href="/" class="flex items-center gap-3 group">
+        <div class="flex items-center gap-2">
+          <img src="/images/logo/Logo%20ITC%20UNU%20512x512.png" alt="Logo ITC" class="w-10 h-10 object-contain group-hover:scale-105 transition-transform" />
+          <div class="hidden sm:block w-px h-8 bg-gray-200"></div>
+          <img src="/images/logo/Logo%20UNU%20512x512.png" alt="Logo UNU" class="hidden sm:block w-10 h-10 object-contain group-hover:scale-105 transition-transform" />
         </div>
-        <span class="font-bold text-xl text-gray-900 tracking-tight">ITC UNU</span>
+        <div class="flex flex-col">
+          <span class="font-bold text-lg text-gray-900 tracking-tight leading-tight">Inclusive Technology Centre</span>
+          <span class="text-[10px] text-gray-500 hidden sm:block">UNU Pasuruan</span>
+        </div>
       </a>
 
       <!-- Desktop Nav -->
-      <nav class="hidden md:flex items-center gap-8">
+      <nav class="hidden lg:flex items-center gap-1">
         {navItems.map(item => (
-          <a href={item.href} class="text-sm font-medium text-gray-600 hover:text-primary transition-colors">
-            {item.name}
-          </a>
+          item.children ? (
+            <div class="relative group">
+              <button class="flex items-center gap-1 text-sm font-medium text-gray-600 hover:text-primary transition-colors px-3 py-2 rounded-lg hover:bg-gray-50">
+                {item.name}
+                <ChevronDown className="w-4 h-4" />
+              </button>
+              <div class="absolute top-full left-0 mt-1 w-56 bg-white rounded-xl shadow-xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                <div class="py-2">
+                  {item.children.map(child => (
+                    <a href={child.href} class="block px-4 py-2 text-sm text-gray-600 hover:text-primary hover:bg-gray-50 transition-colors">
+                      {child.name}
+                    </a>
+                  ))}
+                </div>
+              </div>
+            </div>
+          ) : (
+            <a href={item.href} class="text-sm font-medium text-gray-600 hover:text-primary transition-colors px-3 py-2 rounded-lg hover:bg-gray-50">
+              {item.name}
+            </a>
+          )
         ))}
-        <a href="/skema" class="bg-primary hover:bg-green-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors shadow-lg shadow-green-900/10">
-          Daftar Sekarang
-        </a>
       </nav>
 
-      <!-- Mobile Button (Simple implementation) -->
-      <button id="mobile-menu-btn" class="md:hidden p-2 text-gray-600 hover:bg-gray-100 rounded-lg">
+      <!-- Mobile Button -->
+      <button id="mobile-menu-btn" class="lg:hidden p-2 text-gray-600 hover:bg-gray-100 rounded-lg">
         <Menu className="w-6 h-6" />
       </button>
     </div>
   </div>
 
-  <!-- Mobile Menu (Hidden by default) -->
-  <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full">
-    <div class="container mx-auto px-4 py-4 flex flex-col gap-4">
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-100 absolute w-full shadow-lg max-h-[80vh] overflow-y-auto">
+    <div class="container mx-auto px-4 py-4 flex flex-col gap-1">
       {navItems.map(item => (
-        <a href={item.href} class="text-base font-medium text-gray-600 hover:text-primary py-2 block">
-          {item.name}
-        </a>
+        item.children ? (
+          <div class="py-2">
+            <p class="text-sm font-semibold text-gray-900 mb-2 px-2">{item.name}</p>
+            <div class="pl-4 flex flex-col gap-1 border-l-2 border-gray-100">
+              {item.children.map(child => (
+                <a href={child.href} class="text-sm text-gray-600 hover:text-primary py-1.5 px-2 block rounded-lg hover:bg-gray-50">
+                  {child.name}
+                </a>
+              ))}
+            </div>
+          </div>
+        ) : (
+          <a href={item.href} class="text-base font-medium text-gray-600 hover:text-primary py-2 px-2 block rounded-lg hover:bg-gray-50">
+            {item.name}
+          </a>
+        )
       ))}
     </div>
   </div>

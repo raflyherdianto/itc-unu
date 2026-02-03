@@ -1,0 +1,211 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import { FlaskConical, Cog, Accessibility, Rocket, HeartHandshake, ArrowRight } from 'lucide-react';
+
+const services = [
+  {
+    id: 'riset',
+    icon: FlaskConical,
+    title: 'Pusat Kajian Inklusif',
+    subtitle: 'Riset & Kajian',
+    description: 'Melakukan penelitian untuk mengidentifikasi kebutuhan teknologi inklusif dan mengembangkan standar desain.',
+    features: [
+      'Identifikasi kebutuhan teknologi inklusif',
+      'Pengembangan standar desain universal',
+      'Penelitian dampak sosial teknologi',
+      'Publikasi hasil kajian',
+    ],
+    color: 'green',
+  },
+  {
+    id: 'rekayasa',
+    icon: Cog,
+    title: 'Rekayasa Teknologi Inklusif',
+    subtitle: 'Rekayasa & Pengembangan',
+    description: 'Merancang dan mengembangkan prototipe produk teknologi berdasarkan hasil kajian.',
+    features: [
+      'Perancangan prototipe teknologi',
+      'Pengembangan produk berbasis riset',
+      'Iterasi desain berdasarkan feedback',
+      'Transfer teknologi ke industri',
+    ],
+    color: 'blue',
+  },
+  {
+    id: 'aksesibilitas',
+    icon: Accessibility,
+    title: 'Aksesibilitas Teknologi',
+    subtitle: 'Pengujian & Validasi',
+    description: 'Menguji teknologi untuk memastikan produk dapat diakses oleh pengguna sasaran.',
+    features: [
+      'Pengujian aksesibilitas produk',
+      'Validasi dengan pengguna sasaran',
+      'Sertifikasi aksesibilitas',
+      'Konsultasi perbaikan desain',
+    ],
+    color: 'purple',
+  },
+  {
+    id: 'inkubasi',
+    icon: Rocket,
+    title: 'Inkubasi Startup',
+    subtitle: 'Akselerasi Bisnis',
+    description: 'Mendukung pengembangan startup dengan pembiayaan, fasilitas, dan jaringan pemasaran.',
+    features: [
+      'Program inkubasi terstruktur',
+      'Akses pembiayaan dan investor',
+      'Fasilitas co-working space',
+      'Jaringan pemasaran dan mentoring',
+    ],
+    color: 'orange',
+  },
+  {
+    id: 'sustainability',
+    icon: HeartHandshake,
+    title: 'Sustainability Service',
+    subtitle: 'Pendampingan Berkelanjutan',
+    description: 'Layanan pendampingan (maintenance) bagi startup hingga mampu mandiri.',
+    features: [
+      'Pendampingan pasca-inkubasi',
+      'Konsultasi bisnis berkelanjutan',
+      'Monitoring dan evaluasi',
+      'Dukungan scaling up',
+    ],
+    color: 'teal',
+  },
+];
+
+const colorClasses = {
+  green: { bg: 'bg-green-100', text: 'text-primary', border: 'border-green-200' },
+  blue: { bg: 'bg-blue-100', text: 'text-blue-600', border: 'border-blue-200' },
+  purple: { bg: 'bg-purple-100', text: 'text-purple-600', border: 'border-purple-200' },
+  orange: { bg: 'bg-orange-100', text: 'text-orange-600', border: 'border-orange-200' },
+  teal: { bg: 'bg-teal-100', text: 'text-teal-600', border: 'border-teal-200' },
+};
+---
+
+<MainLayout title="Layanan Utama - ITC UNU Pasuruan" description="Layanan terintegrasi dari kajian, rekayasa, aksesibilitas, hingga inkubasi startup teknologi inklusif">
+  <!-- Hero -->
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="max-w-3xl mx-auto text-center">
+        <span class="text-primary font-semibold text-sm uppercase tracking-wider">Layanan Utama</span>
+        <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mt-2 mb-6">Divisi & Layanan ITC</h1>
+        <p class="text-lg text-gray-500 leading-relaxed">
+          Struktur operasional ITC dirancang untuk memberikan layanan terintegrasi dari tahap kajian hingga keberlanjutan, memastikan setiap inovasi teknologi inklusif dapat memberikan dampak nyata.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="space-y-8">
+        {services.map((service, index) => {
+          const colors = colorClasses[service.color as keyof typeof colorClasses];
+          return (
+            <div id={service.id} class="bg-white rounded-3xl p-8 md:p-10 border border-gray-100 shadow-sm hover:shadow-lg transition-shadow scroll-mt-24">
+              <div class="flex flex-col lg:flex-row gap-8">
+                <div class="lg:w-2/3">
+                  <div class="flex items-start gap-4 mb-6">
+                    <div class={`w-14 h-14 ${colors.bg} rounded-2xl flex items-center justify-center ${colors.text} shrink-0`}>
+                      <service.icon size={28} />
+                    </div>
+                    <div>
+                      <p class={`text-xs font-semibold uppercase tracking-wider ${colors.text} mb-1`}>{service.subtitle}</p>
+                      <h2 class="text-2xl font-bold text-gray-900">{service.title}</h2>
+                    </div>
+                  </div>
+                  <p class="text-gray-600 text-lg leading-relaxed mb-6">{service.description}</p>
+                  <a href="/kontak" class="inline-flex items-center gap-2 text-primary font-semibold hover:underline">
+                    Konsultasi Layanan <ArrowRight className="w-4 h-4" />
+                  </a>
+                </div>
+                <div class="lg:w-1/3">
+                  <div class={`bg-gray-50 rounded-2xl p-6 border ${colors.border}`}>
+                    <h4 class="font-semibold text-gray-900 mb-4">Cakupan Layanan:</h4>
+                    <ul class="space-y-3">
+                      {service.features.map(feature => (
+                        <li class="flex items-start gap-2 text-gray-600 text-sm">
+                          <span class={`mt-1.5 w-1.5 h-1.5 ${colors.bg} ${colors.text} rounded-full shrink-0`}></span>
+                          {feature}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <!-- Lab Section -->
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-12">
+          <span class="text-primary font-semibold text-sm uppercase tracking-wider">Fasilitas</span>
+          <h2 class="text-3xl font-bold text-gray-900 mt-2 mb-4">Laboratorium Terpadu</h2>
+          <p class="text-gray-500 text-lg">Fasilitas laboratorium siklik yang melayani masyarakat secara utuh dari kajian, rekayasa, hingga aksesibilitas.</p>
+        </div>
+
+        <div class="bg-gradient-to-br from-gray-900 to-gray-800 rounded-3xl p-8 md:p-12 text-white">
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+            <div class="text-center">
+              <div class="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                <FlaskConical className="w-7 h-7" />
+              </div>
+              <h3 class="font-bold text-base mb-2">Lab Kajian</h3>
+              <p class="text-gray-400 text-xs">Ruang penelitian dan analisis kebutuhan teknologi inklusif.</p>
+            </div>
+            <div class="text-center">
+              <div class="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                <Cog className="w-7 h-7" />
+              </div>
+              <h3 class="font-bold text-base mb-2">Lab Rekayasa</h3>
+              <p class="text-gray-400 text-xs">Workshop pembuatan prototipe dan pengembangan produk.</p>
+            </div>
+            <div class="text-center">
+              <div class="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                <Accessibility className="w-7 h-7" />
+              </div>
+              <h3 class="font-bold text-base mb-2">Lab Aksesibilitas</h3>
+              <p class="text-gray-400 text-xs">Ruang pengujian dengan pengguna dan validasi aksesibilitas.</p>
+            </div>
+            <div class="text-center">
+              <div class="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                <Rocket className="w-7 h-7" />
+              </div>
+              <h3 class="font-bold text-base mb-2">Pusat Inkubasi Startup</h3>
+              <p class="text-gray-400 text-xs">Fasilitas co-working dan pendampingan untuk startup teknologi.</p>
+            </div>
+            <div class="text-center">
+              <div class="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                <HeartHandshake className="w-7 h-7" />
+              </div>
+              <h3 class="font-bold text-base mb-2">Sustainability Service</h3>
+              <p class="text-gray-400 text-xs">Layanan pendampingan berkelanjutan hingga startup mandiri.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 bg-primary">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="max-w-3xl mx-auto text-center text-white">
+        <h2 class="text-2xl md:text-3xl font-bold mb-4">Butuh Layanan Khusus?</h2>
+        <p class="text-green-100 mb-6">Konsultasikan kebutuhan Anda dengan tim kami untuk solusi teknologi inklusif yang tepat.</p>
+        <a href="/kontak" class="inline-flex px-8 py-4 bg-white text-primary font-bold rounded-xl hover:bg-gray-100 transition-colors">
+          Hubungi Kami
+        </a>
+      </div>
+    </div>
+  </section>
+</MainLayout>

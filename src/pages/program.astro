@@ -1,0 +1,863 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import { Recycle, GraduationCap, Award, ArrowRight, Leaf, Bug, Fuel, Sprout, Code, Brain, Users } from 'lucide-react';
+---
+
+<MainLayout title="Program & Inovasi - ITC UNU Pasuruan" description="Program unggulan ITC: Waste Management, Pelatihan & Edukasi, dan Beasiswa untuk teknologi inklusif">
+  <!-- Hero -->
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="max-w-3xl mx-auto text-center">
+        <span class="text-primary font-semibold text-sm uppercase tracking-wider">Program & Inovasi</span>
+        <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mt-2 mb-6">Inovasi Berdampak Nyata</h1>
+        <p class="text-lg text-gray-500 leading-relaxed">
+          Program unggulan ITC yang berfokus pada solusi nyata untuk masyarakat dan lingkungan melalui teknologi inklusif.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Waste Management Section -->
+  <section id="waste-management" class="py-20 bg-gray-50 scroll-mt-20">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="max-w-5xl mx-auto">
+        <div class="flex items-center gap-4 mb-8">
+          <div class="w-14 h-14 bg-green-100 rounded-2xl flex items-center justify-center text-primary">
+            <Recycle size={28} />
+          </div>
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-primary mb-1">Circular Economy</p>
+            <h2 class="text-3xl font-bold text-gray-900">Waste Management Terintegrasi</h2>
+          </div>
+        </div>
+
+        <p class="text-gray-600 text-lg mb-10 max-w-3xl">
+          Konsep Circular Economy ITC mengolah sampah organik menjadi produk bernilai tinggi. Dari limbah menjadi sumber daya yang bermanfaat bagi masyarakat dan lingkungan.
+        </p>
+
+        <!-- Cycle Diagram -->
+        <div class="bg-white rounded-3xl p-8 md:p-10 border border-gray-100 mb-10">
+          <h3 class="text-xl font-bold text-gray-900 mb-8 text-center">Siklus Pengelolaan Sampah</h3>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="text-center">
+              <div class="w-20 h-20 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Leaf className="w-10 h-10 text-amber-600" />
+              </div>
+              <h4 class="font-bold text-gray-900 mb-1">Sampah Organik</h4>
+              <p class="text-gray-500 text-sm">Input bahan baku</p>
+            </div>
+            <div class="text-center">
+              <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Bug className="w-10 h-10 text-orange-600" />
+              </div>
+              <h4 class="font-bold text-gray-900 mb-1">Maggot (BSF)</h4>
+              <p class="text-gray-500 text-sm">Pengurai organik</p>
+            </div>
+            <div class="text-center">
+              <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Sprout className="w-10 h-10 text-green-600" />
+              </div>
+              <h4 class="font-bold text-gray-900 mb-1">Pupuk Kompos</h4>
+              <p class="text-gray-500 text-sm">Penyubur tanah</p>
+            </div>
+            <div class="text-center">
+              <div class="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Fuel className="w-10 h-10 text-blue-600" />
+              </div>
+              <h4 class="font-bold text-gray-900 mb-1">Biogas</h4>
+              <p class="text-gray-500 text-sm">Energi terbarukan</p>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-8 border-t border-gray-100">
+            <div class="flex flex-wrap justify-center gap-4">
+              <div class="inline-flex items-center gap-2 px-4 py-2 bg-gray-50 rounded-full">
+                <span class="w-3 h-3 bg-amber-500 rounded-full"></span>
+                <span class="text-sm text-gray-600">Pakan Ternak/Ikan</span>
+              </div>
+              <div class="inline-flex items-center gap-2 px-4 py-2 bg-gray-50 rounded-full">
+                <span class="w-3 h-3 bg-green-500 rounded-full"></span>
+                <span class="text-sm text-gray-600">Pertanian Organik</span>
+              </div>
+              <div class="inline-flex items-center gap-2 px-4 py-2 bg-gray-50 rounded-full">
+                <span class="w-3 h-3 bg-blue-500 rounded-full"></span>
+                <span class="text-sm text-gray-600">Listrik & Gas</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-white p-6 rounded-2xl border border-gray-100">
+            <h4 class="font-bold text-gray-900 mb-2">Bank Sampah Digital</h4>
+            <p class="text-gray-500 text-sm">Sistem pengelolaan bank sampah berbasis digital untuk efisiensi dan transparansi.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl border border-gray-100">
+            <h4 class="font-bold text-gray-900 mb-2">Kunjungan Industri</h4>
+            <p class="text-gray-500 text-sm">Program edukasi dan kunjungan untuk mempelajari proses pengelolaan limbah.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl border border-gray-100">
+            <h4 class="font-bold text-gray-900 mb-2">Konsultasi Limbah</h4>
+            <p class="text-gray-500 text-sm">Layanan konsultasi pengelolaan limbah untuk industri dan komunitas.</p>
+          </div>
+        </div>
+
+        <!-- Image Slider -->
+        <div class="mt-10">
+          <h3 class="text-lg font-bold text-gray-900 mb-6 text-center">Galeri Waste Management</h3>
+          <div class="relative overflow-hidden rounded-2xl" id="waste-slider">
+            <div class="flex transition-transform duration-500 ease-in-out" id="waste-slider-track">
+              <div class="w-full flex-shrink-0">
+                <img src="/images/program/Waste1.png" alt="Waste Management 1" class="waste-img w-full h-64 md:h-96 object-cover rounded-2xl cursor-pointer hover:opacity-90 transition-opacity" data-src="/images/program/Waste1.png" />
+              </div>
+              <div class="w-full flex-shrink-0">
+                <img src="/images/program/Waste2.png" alt="Waste Management 2" class="waste-img w-full h-64 md:h-96 object-cover rounded-2xl cursor-pointer hover:opacity-90 transition-opacity" data-src="/images/program/Waste2.png" />
+              </div>
+              <div class="w-full flex-shrink-0">
+                <img src="/images/program/Waste3.png" alt="Waste Management 3" class="waste-img w-full h-64 md:h-96 object-cover rounded-2xl cursor-pointer hover:opacity-90 transition-opacity" data-src="/images/program/Waste3.png" />
+              </div>
+              <div class="w-full flex-shrink-0">
+                <img src="/images/program/Waste4.png" alt="Waste Management 4" class="waste-img w-full h-64 md:h-96 object-cover rounded-2xl cursor-pointer hover:opacity-90 transition-opacity" data-src="/images/program/Waste4.png" />
+              </div>
+            </div>
+            <!-- Navigation Buttons -->
+            <button id="waste-prev" class="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/90 hover:bg-white rounded-full shadow-lg flex items-center justify-center text-gray-700 hover:text-primary transition-colors z-10">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button id="waste-next" class="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/90 hover:bg-white rounded-full shadow-lg flex items-center justify-center text-gray-700 hover:text-primary transition-colors z-10">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <!-- Dots Indicator -->
+            <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10">
+              <button class="waste-dot w-2.5 h-2.5 rounded-full bg-white/50 hover:bg-white transition-colors" data-index="0"></button>
+              <button class="waste-dot w-2.5 h-2.5 rounded-full bg-white/50 hover:bg-white transition-colors" data-index="1"></button>
+              <button class="waste-dot w-2.5 h-2.5 rounded-full bg-white/50 hover:bg-white transition-colors" data-index="2"></button>
+              <button class="waste-dot w-2.5 h-2.5 rounded-full bg-white/50 hover:bg-white transition-colors" data-index="3"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Image Modal -->
+  <div id="image-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-sm">
+    <button id="modal-close" class="absolute top-4 right-4 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+    <button id="modal-prev" class="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <button id="modal-next" class="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+    <img id="modal-image" src="" alt="Full size image" class="max-w-[90vw] max-h-[90vh] object-contain rounded-lg" />
+    <div class="absolute bottom-4 left-1/2 -translate-x-1/2 text-white/70 text-sm" id="modal-counter"></div>
+  </div>
+
+  <!-- Beasiswa Image Modal -->
+  <div id="beasiswa-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-sm">
+    <button id="beasiswa-modal-close" class="absolute top-4 right-4 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+    <button id="beasiswa-modal-prev" class="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <button id="beasiswa-modal-next" class="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+    <img id="beasiswa-modal-image" src="" alt="Full size image" class="max-w-[90vw] max-h-[90vh] object-contain rounded-lg" />
+    <div class="absolute bottom-4 left-1/2 -translate-x-1/2 text-white/70 text-sm" id="beasiswa-modal-counter"></div>
+  </div>
+
+  <!-- Pelatihan Image Modal -->
+  <div id="pelatihan-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-sm">
+    <button id="pelatihan-modal-close" class="absolute top-4 right-4 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+    <button id="pelatihan-modal-prev" class="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <button id="pelatihan-modal-next" class="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+    <img id="pelatihan-modal-image" src="" alt="Full size image" class="max-w-[90vw] max-h-[90vh] object-contain rounded-lg" />
+    <div class="absolute bottom-4 left-1/2 -translate-x-1/2 text-white/70 text-sm" id="pelatihan-modal-counter"></div>
+  </div>
+
+  <script>
+    const track = document.getElementById('waste-slider-track');
+    const prevBtn = document.getElementById('waste-prev');
+    const nextBtn = document.getElementById('waste-next');
+    const dots = document.querySelectorAll('.waste-dot');
+    let currentIndex = 0;
+    const totalSlides = 4;
+    const images = [
+      '/images/program/Waste1.png',
+      '/images/program/Waste2.png',
+      '/images/program/Waste3.png',
+      '/images/program/Waste4.png'
+    ];
+
+    function updateSlider() {
+      if (track) {
+        track.style.transform = `translateX(-${currentIndex * 100}%)`;
+      }
+      dots.forEach((dot, index) => {
+        if (index === currentIndex) {
+          dot.classList.remove('bg-white/50');
+          dot.classList.add('bg-white');
+        } else {
+          dot.classList.remove('bg-white');
+          dot.classList.add('bg-white/50');
+        }
+      });
+    }
+
+    prevBtn?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+      updateSlider();
+    });
+
+    nextBtn?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      currentIndex = (currentIndex + 1) % totalSlides;
+      updateSlider();
+    });
+
+    dots.forEach((dot) => {
+      dot.addEventListener('click', (e) => {
+        e.stopPropagation();
+        currentIndex = parseInt(dot.getAttribute('data-index') || '0');
+        updateSlider();
+      });
+    });
+
+    // Auto-slide every 5 seconds
+    let autoSlideInterval = setInterval(() => {
+      currentIndex = (currentIndex + 1) % totalSlides;
+      updateSlider();
+    }, 5000);
+
+    // Initialize
+    updateSlider();
+
+    // Modal functionality
+    const modal = document.getElementById('image-modal');
+    const modalImage = document.getElementById('modal-image') as HTMLImageElement;
+    const modalClose = document.getElementById('modal-close');
+    const modalPrev = document.getElementById('modal-prev');
+    const modalNext = document.getElementById('modal-next');
+    const modalCounter = document.getElementById('modal-counter');
+    const wasteImages = document.querySelectorAll('.waste-img');
+    let modalIndex = 0;
+
+    function openModal(index: number) {
+      modalIndex = index;
+      if (modal && modalImage) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        modalImage.src = images[modalIndex];
+        if (modalCounter) {
+          modalCounter.textContent = `${modalIndex + 1} / ${totalSlides}`;
+        }
+        document.body.style.overflow = 'hidden';
+        // Pause auto-slide when modal is open
+        clearInterval(autoSlideInterval);
+      }
+    }
+
+    function closeModal() {
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+        // Resume auto-slide when modal is closed
+        autoSlideInterval = setInterval(() => {
+          currentIndex = (currentIndex + 1) % totalSlides;
+          updateSlider();
+        }, 5000);
+      }
+    }
+
+    function updateModal() {
+      if (modalImage) {
+        modalImage.src = images[modalIndex];
+      }
+      if (modalCounter) {
+        modalCounter.textContent = `${modalIndex + 1} / ${totalSlides}`;
+      }
+    }
+
+    wasteImages.forEach((img, index) => {
+      img.addEventListener('click', () => openModal(index));
+    });
+
+    modalClose?.addEventListener('click', closeModal);
+
+    modalPrev?.addEventListener('click', () => {
+      modalIndex = (modalIndex - 1 + totalSlides) % totalSlides;
+      updateModal();
+    });
+
+    modalNext?.addEventListener('click', () => {
+      modalIndex = (modalIndex + 1) % totalSlides;
+      updateModal();
+    });
+
+    // Close on backdrop click
+    modal?.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        closeModal();
+      }
+    });
+
+    // Close on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeModal();
+      }
+      if (!modal?.classList.contains('hidden')) {
+        if (e.key === 'ArrowLeft') {
+          modalIndex = (modalIndex - 1 + totalSlides) % totalSlides;
+          updateModal();
+        }
+        if (e.key === 'ArrowRight') {
+          modalIndex = (modalIndex + 1) % totalSlides;
+          updateModal();
+        }
+      }
+    });
+  </script>
+
+  <!-- Beasiswa Slider Script -->
+  <script>
+    // Beasiswa Slider
+    const beasiswaTrack = document.getElementById('beasiswa-slider-track');
+    const beasiswaPrevBtn = document.getElementById('beasiswa-prev');
+    const beasiswaNextBtn = document.getElementById('beasiswa-next');
+    const beasiswaDots = document.querySelectorAll('.beasiswa-dot');
+    const beasiswaImages = [
+      '/images/program/Beasiswa1.png',
+      '/images/program/Beasiswa2.png',
+      '/images/program/Beasiswa3.png'
+    ];
+    const totalBeasiswaSlides = beasiswaImages.length;
+    let beasiswaIndex = 0;
+
+    function updateBeasiswaSlider() {
+      if (beasiswaTrack) {
+        beasiswaTrack.style.transform = `translateX(-${beasiswaIndex * 100}%)`;
+      }
+      beasiswaDots.forEach((dot, index) => {
+        if (index === beasiswaIndex) {
+          dot.classList.add('bg-white');
+          dot.classList.remove('bg-white/50');
+        } else {
+          dot.classList.remove('bg-white');
+          dot.classList.add('bg-white/50');
+        }
+      });
+    }
+
+    beasiswaPrevBtn?.addEventListener('click', () => {
+      beasiswaIndex = (beasiswaIndex - 1 + totalBeasiswaSlides) % totalBeasiswaSlides;
+      updateBeasiswaSlider();
+    });
+
+    beasiswaNextBtn?.addEventListener('click', () => {
+      beasiswaIndex = (beasiswaIndex + 1) % totalBeasiswaSlides;
+      updateBeasiswaSlider();
+    });
+
+    beasiswaDots.forEach(dot => {
+      dot.addEventListener('click', (e) => {
+        e.stopPropagation();
+        beasiswaIndex = parseInt(dot.getAttribute('data-index') || '0');
+        updateBeasiswaSlider();
+      });
+    });
+
+    // Auto-slide every 5 seconds
+    let beasiswaAutoSlide = setInterval(() => {
+      beasiswaIndex = (beasiswaIndex + 1) % totalBeasiswaSlides;
+      updateBeasiswaSlider();
+    }, 5000);
+
+    // Initialize
+    updateBeasiswaSlider();
+
+    // Beasiswa Modal functionality
+    const beasiswaModal = document.getElementById('beasiswa-modal');
+    const beasiswaModalImage = document.getElementById('beasiswa-modal-image') as HTMLImageElement;
+    const beasiswaModalClose = document.getElementById('beasiswa-modal-close');
+    const beasiswaModalPrev = document.getElementById('beasiswa-modal-prev');
+    const beasiswaModalNext = document.getElementById('beasiswa-modal-next');
+    const beasiswaModalCounter = document.getElementById('beasiswa-modal-counter');
+    const beasiswaImgElements = document.querySelectorAll('.beasiswa-img');
+    let beasiswaModalIndex = 0;
+
+    function openBeasiswaModal(index: number) {
+      beasiswaModalIndex = index;
+      if (beasiswaModal && beasiswaModalImage) {
+        beasiswaModal.classList.remove('hidden');
+        beasiswaModal.classList.add('flex');
+        beasiswaModalImage.src = beasiswaImages[beasiswaModalIndex];
+        if (beasiswaModalCounter) {
+          beasiswaModalCounter.textContent = `${beasiswaModalIndex + 1} / ${totalBeasiswaSlides}`;
+        }
+        document.body.style.overflow = 'hidden';
+        clearInterval(beasiswaAutoSlide);
+      }
+    }
+
+    function closeBeasiswaModal() {
+      if (beasiswaModal) {
+        beasiswaModal.classList.add('hidden');
+        beasiswaModal.classList.remove('flex');
+        document.body.style.overflow = '';
+        beasiswaAutoSlide = setInterval(() => {
+          beasiswaIndex = (beasiswaIndex + 1) % totalBeasiswaSlides;
+          updateBeasiswaSlider();
+        }, 5000);
+      }
+    }
+
+    function updateBeasiswaModal() {
+      if (beasiswaModalImage) {
+        beasiswaModalImage.src = beasiswaImages[beasiswaModalIndex];
+      }
+      if (beasiswaModalCounter) {
+        beasiswaModalCounter.textContent = `${beasiswaModalIndex + 1} / ${totalBeasiswaSlides}`;
+      }
+    }
+
+    beasiswaImgElements.forEach((img, index) => {
+      img.addEventListener('click', () => openBeasiswaModal(index));
+    });
+
+    beasiswaModalClose?.addEventListener('click', closeBeasiswaModal);
+
+    beasiswaModalPrev?.addEventListener('click', () => {
+      beasiswaModalIndex = (beasiswaModalIndex - 1 + totalBeasiswaSlides) % totalBeasiswaSlides;
+      updateBeasiswaModal();
+    });
+
+    beasiswaModalNext?.addEventListener('click', () => {
+      beasiswaModalIndex = (beasiswaModalIndex + 1) % totalBeasiswaSlides;
+      updateBeasiswaModal();
+    });
+
+    beasiswaModal?.addEventListener('click', (e) => {
+      if (e.target === beasiswaModal) {
+        closeBeasiswaModal();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (!beasiswaModal?.classList.contains('hidden')) {
+        if (e.key === 'Escape') {
+          closeBeasiswaModal();
+        }
+        if (e.key === 'ArrowLeft') {
+          beasiswaModalIndex = (beasiswaModalIndex - 1 + totalBeasiswaSlides) % totalBeasiswaSlides;
+          updateBeasiswaModal();
+        }
+        if (e.key === 'ArrowRight') {
+          beasiswaModalIndex = (beasiswaModalIndex + 1) % totalBeasiswaSlides;
+          updateBeasiswaModal();
+        }
+      }
+    });
+  </script>
+
+  <!-- Pelatihan Slider Script -->
+  <script>
+    // Pelatihan Slider
+    const pelatihanTrack = document.getElementById('pelatihan-slider-track');
+    const pelatihanPrevBtn = document.getElementById('pelatihan-prev');
+    const pelatihanNextBtn = document.getElementById('pelatihan-next');
+    const pelatihanDots = document.querySelectorAll('.pelatihan-dot');
+    const pelatihanImages = [
+      '/images/program/Pelatihan1.png',
+      '/images/program/Pelatihan2.png',
+      '/images/program/Pelatihan3.png',
+      '/images/program/Pelatihan4.png'
+    ];
+    const totalPelatihanSlides = pelatihanImages.length;
+    let pelatihanIndex = 0;
+
+    function updatePelatihanSlider() {
+      if (pelatihanTrack) {
+        pelatihanTrack.style.transform = `translateX(-${pelatihanIndex * 100}%)`;
+      }
+      pelatihanDots.forEach((dot, index) => {
+        if (index === pelatihanIndex) {
+          dot.classList.add('bg-white');
+          dot.classList.remove('bg-white/50');
+        } else {
+          dot.classList.remove('bg-white');
+          dot.classList.add('bg-white/50');
+        }
+      });
+    }
+
+    pelatihanPrevBtn?.addEventListener('click', () => {
+      pelatihanIndex = (pelatihanIndex - 1 + totalPelatihanSlides) % totalPelatihanSlides;
+      updatePelatihanSlider();
+    });
+
+    pelatihanNextBtn?.addEventListener('click', () => {
+      pelatihanIndex = (pelatihanIndex + 1) % totalPelatihanSlides;
+      updatePelatihanSlider();
+    });
+
+    pelatihanDots.forEach(dot => {
+      dot.addEventListener('click', (e) => {
+        e.stopPropagation();
+        pelatihanIndex = parseInt(dot.getAttribute('data-index') || '0');
+        updatePelatihanSlider();
+      });
+    });
+
+    // Auto-slide every 5 seconds
+    let pelatihanAutoSlide = setInterval(() => {
+      pelatihanIndex = (pelatihanIndex + 1) % totalPelatihanSlides;
+      updatePelatihanSlider();
+    }, 5000);
+
+    // Initialize
+    updatePelatihanSlider();
+
+    // Pelatihan Modal functionality
+    const pelatihanModal = document.getElementById('pelatihan-modal');
+    const pelatihanModalImage = document.getElementById('pelatihan-modal-image') as HTMLImageElement;
+    const pelatihanModalClose = document.getElementById('pelatihan-modal-close');
+    const pelatihanModalPrev = document.getElementById('pelatihan-modal-prev');
+    const pelatihanModalNext = document.getElementById('pelatihan-modal-next');
+    const pelatihanModalCounter = document.getElementById('pelatihan-modal-counter');
+    const pelatihanImgElements = document.querySelectorAll('.pelatihan-img');
+    let pelatihanModalIndex = 0;
+
+    function openPelatihanModal(index: number) {
+      pelatihanModalIndex = index;
+      if (pelatihanModal && pelatihanModalImage) {
+        pelatihanModal.classList.remove('hidden');
+        pelatihanModal.classList.add('flex');
+        pelatihanModalImage.src = pelatihanImages[pelatihanModalIndex];
+        if (pelatihanModalCounter) {
+          pelatihanModalCounter.textContent = `${pelatihanModalIndex + 1} / ${totalPelatihanSlides}`;
+        }
+        document.body.style.overflow = 'hidden';
+        clearInterval(pelatihanAutoSlide);
+      }
+    }
+
+    function closePelatihanModal() {
+      if (pelatihanModal) {
+        pelatihanModal.classList.add('hidden');
+        pelatihanModal.classList.remove('flex');
+        document.body.style.overflow = '';
+        pelatihanAutoSlide = setInterval(() => {
+          pelatihanIndex = (pelatihanIndex + 1) % totalPelatihanSlides;
+          updatePelatihanSlider();
+        }, 5000);
+      }
+    }
+
+    function updatePelatihanModal() {
+      if (pelatihanModalImage) {
+        pelatihanModalImage.src = pelatihanImages[pelatihanModalIndex];
+      }
+      if (pelatihanModalCounter) {
+        pelatihanModalCounter.textContent = `${pelatihanModalIndex + 1} / ${totalPelatihanSlides}`;
+      }
+    }
+
+    pelatihanImgElements.forEach((img, index) => {
+      img.addEventListener('click', () => openPelatihanModal(index));
+    });
+
+    pelatihanModalClose?.addEventListener('click', closePelatihanModal);
+
+    pelatihanModalPrev?.addEventListener('click', () => {
+      pelatihanModalIndex = (pelatihanModalIndex - 1 + totalPelatihanSlides) % totalPelatihanSlides;
+      updatePelatihanModal();
+    });
+
+    pelatihanModalNext?.addEventListener('click', () => {
+      pelatihanModalIndex = (pelatihanModalIndex + 1) % totalPelatihanSlides;
+      updatePelatihanModal();
+    });
+
+    pelatihanModal?.addEventListener('click', (e) => {
+      if (e.target === pelatihanModal) {
+        closePelatihanModal();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (!pelatihanModal?.classList.contains('hidden')) {
+        if (e.key === 'Escape') {
+          closePelatihanModal();
+        }
+        if (e.key === 'ArrowLeft') {
+          pelatihanModalIndex = (pelatihanModalIndex - 1 + totalPelatihanSlides) % totalPelatihanSlides;
+          updatePelatihanModal();
+        }
+        if (e.key === 'ArrowRight') {
+          pelatihanModalIndex = (pelatihanModalIndex + 1) % totalPelatihanSlides;
+          updatePelatihanModal();
+        }
+      }
+    });
+  </script>
+
+  <!-- Training Section -->
+  <section id="pelatihan" class="py-20 bg-white scroll-mt-20">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="max-w-5xl mx-auto">
+        <div class="flex items-center gap-4 mb-8">
+          <div class="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center text-blue-600">
+            <GraduationCap size={28} />
+          </div>
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-blue-600 mb-1">Pendidikan</p>
+            <h2 class="text-3xl font-bold text-gray-900">Pelatihan & Edukasi</h2>
+          </div>
+        </div>
+
+        <p class="text-gray-600 text-lg mb-10 max-w-3xl">
+          Program pelatihan komprehensif untuk meningkatkan kapasitas masyarakat dalam bidang teknologi, pendidikan, dan kewirausahaan.
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-8">
+          <!-- Training 1 -->
+          <div class="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl border border-blue-100">
+            <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center text-blue-600 mb-4">
+              <GraduationCap size={24} />
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Pelatihan Guru & Teknologi Pendidikan</h3>
+            <p class="text-gray-600 mb-4">Meningkatkan kompetensi guru dalam mengintegrasikan teknologi ke dalam proses pembelajaran.</p>
+            <ul class="space-y-2 text-sm text-gray-500">
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span>
+                Digital literacy untuk pendidik
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span>
+                Pembuatan konten pembelajaran digital
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span>
+                E-learning platform management
+              </li>
+            </ul>
+          </div>
+
+          <!-- Training 2 -->
+          <div class="bg-gradient-to-br from-purple-50 to-white p-8 rounded-2xl border border-purple-100">
+            <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center text-purple-600 mb-4">
+              <Users size={24} />
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Bootcamp & Inkubasi Pemuda</h3>
+            <p class="text-gray-600 mb-4">Program intensif untuk pemuda marginal dalam mengembangkan keterampilan dan usaha.</p>
+            <ul class="space-y-2 text-sm text-gray-500">
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 bg-purple-500 rounded-full"></span>
+                Pelatihan kewirausahaan
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 bg-purple-500 rounded-full"></span>
+                Inkubasi ide bisnis
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 bg-purple-500 rounded-full"></span>
+                Pendampingan startup
+              </li>
+            </ul>
+          </div>
+
+          <!-- Training 3 -->
+          <div class="bg-gradient-to-br from-green-50 to-white p-8 rounded-2xl border border-green-100">
+            <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center text-primary mb-4">
+              <Code size={24} />
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Next Generation Skill: Coding</h3>
+            <p class="text-gray-600 mb-4">Pelatihan pemrograman untuk masyarakat kurang beruntung agar siap menghadapi era digital.</p>
+            <ul class="space-y-2 text-sm text-gray-500">
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 bg-green-500 rounded-full"></span>
+                Web development fundamentals
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 bg-green-500 rounded-full"></span>
+                Mobile app development
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 bg-green-500 rounded-full"></span>
+                Database management
+              </li>
+            </ul>
+          </div>
+
+          <!-- Training 4 -->
+          <div class="bg-gradient-to-br from-orange-50 to-white p-8 rounded-2xl border border-orange-100">
+            <div class="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center text-orange-600 mb-4">
+              <Brain size={24} />
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Next Generation Skill: AI</h3>
+            <p class="text-gray-600 mb-4">Pengenalan dan pemanfaatan Artificial Intelligence untuk efisiensi dan produktivitas.</p>
+            <ul class="space-y-2 text-sm text-gray-500">
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 bg-orange-500 rounded-full"></span>
+                AI fundamentals & applications
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 bg-orange-500 rounded-full"></span>
+                Prompt engineering
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 bg-orange-500 rounded-full"></span>
+                AI untuk bisnis dan pendidikan
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Pelatihan Image Slider -->
+        <div class="mt-12">
+          <h3 class="text-lg font-bold text-gray-900 mb-6 text-center">Galeri Pelatihan & Edukasi</h3>
+          <div class="relative overflow-hidden rounded-2xl" id="pelatihan-slider">
+            <div class="flex transition-transform duration-500 ease-in-out" id="pelatihan-slider-track">
+              <div class="w-full flex-shrink-0">
+                <img src="/images/program/Pelatihan1.png" alt="Pelatihan 1" class="pelatihan-img w-full h-64 md:h-80 object-cover rounded-2xl cursor-pointer hover:opacity-90 transition-opacity" data-index="0" />
+              </div>
+              <div class="w-full flex-shrink-0">
+                <img src="/images/program/Pelatihan2.png" alt="Pelatihan 2" class="pelatihan-img w-full h-64 md:h-80 object-cover rounded-2xl cursor-pointer hover:opacity-90 transition-opacity" data-index="1" />
+              </div>
+              <div class="w-full flex-shrink-0">
+                <img src="/images/program/Pelatihan3.png" alt="Pelatihan 3" class="pelatihan-img w-full h-64 md:h-80 object-cover rounded-2xl cursor-pointer hover:opacity-90 transition-opacity" data-index="2" />
+              </div>
+              <div class="w-full flex-shrink-0">
+                <img src="/images/program/Pelatihan4.png" alt="Pelatihan 4" class="pelatihan-img w-full h-64 md:h-80 object-cover rounded-2xl cursor-pointer hover:opacity-90 transition-opacity" data-index="3" />
+              </div>
+            </div>
+            <!-- Navigation Buttons -->
+            <button id="pelatihan-prev" class="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/20 hover:bg-black/30 rounded-full shadow-lg flex items-center justify-center text-white transition-colors z-10">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button id="pelatihan-next" class="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/20 hover:bg-black/30 rounded-full shadow-lg flex items-center justify-center text-white transition-colors z-10">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <!-- Dots Indicator -->
+            <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10">
+              <button class="pelatihan-dot w-2.5 h-2.5 rounded-full bg-white/50 hover:bg-white transition-colors" data-index="0"></button>
+              <button class="pelatihan-dot w-2.5 h-2.5 rounded-full bg-white/50 hover:bg-white transition-colors" data-index="1"></button>
+              <button class="pelatihan-dot w-2.5 h-2.5 rounded-full bg-white/50 hover:bg-white transition-colors" data-index="2"></button>
+              <button class="pelatihan-dot w-2.5 h-2.5 rounded-full bg-white/50 hover:bg-white transition-colors" data-index="3"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scholarship Section -->
+  <section id="beasiswa" class="py-20 bg-gradient-to-br from-primary to-green-700 text-white scroll-mt-20">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="max-w-4xl mx-auto">
+        <div class="flex items-center gap-4 mb-8">
+          <div class="w-14 h-14 bg-white/20 rounded-2xl flex items-center justify-center">
+            <Award size={28} />
+          </div>
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-green-200 mb-1">Kesempatan</p>
+            <h2 class="text-3xl font-bold">Program Beasiswa</h2>
+          </div>
+        </div>
+
+        <p class="text-green-100 text-lg mb-10 max-w-3xl">
+          ITC menyediakan program beasiswa untuk masyarakat kurang mampu yang memiliki potensi dan semangat belajar tinggi di bidang teknologi.
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="bg-white/10 backdrop-blur-sm p-6 rounded-2xl border border-white/20">
+            <h3 class="font-bold text-lg mb-3">Beasiswa Pelatihan</h3>
+            <p class="text-green-100 text-sm mb-4">Akses gratis ke seluruh program pelatihan ITC untuk peserta terpilih.</p>
+            <ul class="space-y-2 text-sm text-green-200">
+              <li>• Pelatihan coding intensif</li>
+              <li>• Sertifikasi kompetensi</li>
+              <li>• Fasilitas belajar lengkap</li>
+            </ul>
+          </div>
+          <div class="bg-white/10 backdrop-blur-sm p-6 rounded-2xl border border-white/20">
+            <h3 class="font-bold text-lg mb-3">Beasiswa Inkubasi</h3>
+            <p class="text-green-100 text-sm mb-4">Dukungan penuh untuk pengembangan startup dari ide hingga operasional.</p>
+            <ul class="space-y-2 text-sm text-green-200">
+              <li>• Pendanaan awal</li>
+              <li>• Mentoring bisnis</li>
+              <li>• Akses ke jaringan investor</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Beasiswa Image Slider -->
+        <div class="mt-10">
+          <h3 class="text-lg font-bold text-white mb-6 text-center">Galeri Program Beasiswa</h3>
+          <div class="relative overflow-hidden rounded-2xl" id="beasiswa-slider">
+            <div class="flex transition-transform duration-500 ease-in-out" id="beasiswa-slider-track">
+              <div class="w-full flex-shrink-0">
+                <img src="/images/program/Beasiswa1.png" alt="Program Beasiswa 1" class="beasiswa-img w-full h-64 md:h-80 object-cover rounded-2xl cursor-pointer hover:opacity-90 transition-opacity" data-index="0" />
+              </div>
+              <div class="w-full flex-shrink-0">
+                <img src="/images/program/Beasiswa2.png" alt="Program Beasiswa 2" class="beasiswa-img w-full h-64 md:h-80 object-cover rounded-2xl cursor-pointer hover:opacity-90 transition-opacity" data-index="1" />
+              </div>
+              <div class="w-full flex-shrink-0">
+                <img src="/images/program/Beasiswa3.png" alt="Program Beasiswa 3" class="beasiswa-img w-full h-64 md:h-80 object-cover rounded-2xl cursor-pointer hover:opacity-90 transition-opacity" data-index="2" />
+              </div>
+            </div>
+            <!-- Navigation Buttons -->
+            <button id="beasiswa-prev" class="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/20 hover:bg-white/30 rounded-full shadow-lg flex items-center justify-center text-white transition-colors z-10">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button id="beasiswa-next" class="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/20 hover:bg-white/30 rounded-full shadow-lg flex items-center justify-center text-white transition-colors z-10">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <!-- Dots Indicator -->
+            <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10">
+              <button class="beasiswa-dot w-2.5 h-2.5 rounded-full bg-white/50 hover:bg-white transition-colors" data-index="0"></button>
+              <button class="beasiswa-dot w-2.5 h-2.5 rounded-full bg-white/50 hover:bg-white transition-colors" data-index="1"></button>
+              <button class="beasiswa-dot w-2.5 h-2.5 rounded-full bg-white/50 hover:bg-white transition-colors" data-index="2"></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-10 text-center">
+          <a href="/kontak" class="inline-flex items-center gap-2 px-8 py-4 bg-white text-primary font-bold rounded-xl hover:bg-gray-100 transition-colors">
+            Daftar Beasiswa <ArrowRight className="w-5 h-5" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="max-w-3xl mx-auto text-center">
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">Tertarik Mengikuti Program?</h2>
+        <p class="text-gray-500 mb-6">Hubungi kami untuk informasi jadwal, biaya, dan pendaftaran program.</p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="/kontak" class="px-6 py-3 bg-primary text-white font-semibold rounded-xl hover:bg-green-700 transition-colors">
+            Hubungi Kami
+          </a>
+          <a href="/blog" class="px-6 py-3 bg-gray-100 text-gray-700 font-semibold rounded-xl hover:bg-gray-200 transition-colors">
+            Lihat Berita
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</MainLayout>

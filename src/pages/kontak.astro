@@ -1,0 +1,196 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import { MapPin, Phone, Mail, Clock, Instagram, Globe, MessageCircle } from 'lucide-react';
+---
+
+<MainLayout title="Kontak - ITC UNU Pasuruan" description="Hubungi Inclusive Technology Centre UNU Pasuruan untuk informasi lebih lanjut">
+  <!-- Hero -->
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="max-w-3xl mx-auto text-center">
+        <span class="text-primary font-semibold text-sm uppercase tracking-wider">Kontak</span>
+        <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mt-2 mb-6">Hubungi Kami</h1>
+        <p class="text-lg text-gray-500 leading-relaxed">
+          Kami siap membantu menjawab pertanyaan Anda tentang program, layanan, dan produk ITC.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Info & Form -->
+  <section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="max-w-5xl mx-auto">
+        <div class="grid lg:grid-cols-5 gap-10">
+          <!-- Contact Info -->
+          <div class="lg:col-span-2 space-y-6">
+            <div class="bg-white p-6 rounded-2xl border border-gray-100">
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center text-primary shrink-0">
+                  <MapPin size={24} />
+                </div>
+                <div>
+                  <h3 class="font-bold text-gray-900 mb-1">Alamat</h3>
+                  <p class="text-gray-500 text-sm">
+                    Universitas Nahdlatul Ulama Pasuruan<br />
+                    Jl. Pd. Asri RW IV, Wr. Dowo Utara, Wr. Dowo, Kec. Pohjentrek<br />
+                    Pasuruan, Jawa Timur
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-gray-100">
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center text-blue-600 shrink-0">
+                  <Phone size={24} />
+                </div>
+                <div>
+                  <h3 class="font-bold text-gray-900 mb-1">Telepon / WhatsApp</h3>
+                  <a href="https://wa.me/628131111700" class="text-primary hover:underline font-medium">
+                    +62 813 1111 700
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-gray-100">
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center text-purple-600 shrink-0">
+                  <Mail size={24} />
+                </div>
+                <div>
+                  <h3 class="font-bold text-gray-900 mb-1">Email</h3>
+                  <a href="mailto:info@itc-unu.ac.id" class="text-primary hover:underline font-medium">
+                    info@itc-unu.ac.id
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-gray-100">
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center text-orange-600 shrink-0">
+                  <Clock size={24} />
+                </div>
+                <div>
+                  <h3 class="font-bold text-gray-900 mb-1">Jam Operasional</h3>
+                  <p class="text-gray-500 text-sm">
+                    Senin - Jumat: 08:00 - 16:00 WIB<br />
+                    Sabtu: 08:00 - 12:00 WIB
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Media -->
+            <div class="bg-gradient-to-br from-primary to-green-700 p-6 rounded-2xl text-white">
+              <h3 class="font-bold mb-4">Ikuti Kami</h3>
+              <div class="flex gap-3">
+                <a href="https://instagram.com/inclusivetech.center" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-white/20 hover:bg-white/30 rounded-lg flex items-center justify-center transition-colors" aria-label="Instagram">
+                  <Instagram size={20} />
+                </a>
+                <a href="#" class="w-10 h-10 bg-white/20 hover:bg-white/30 rounded-lg flex items-center justify-center transition-colors" aria-label="Website">
+                  <Globe size={20} />
+                </a>
+                <a href="https://wa.me/628131111700" class="w-10 h-10 bg-white/20 hover:bg-white/30 rounded-lg flex items-center justify-center transition-colors" aria-label="WhatsApp">
+                  <MessageCircle size={20} />
+                </a>
+              </div>
+              <p class="text-green-100 text-sm mt-4">@inclusivetech.center</p>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="lg:col-span-3">
+            <div class="bg-white p-8 rounded-2xl border border-gray-100">
+              <h2 class="text-2xl font-bold text-gray-900 mb-6">Kirim Pesan</h2>
+              <form class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                  <div>
+                    <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Nama Lengkap</label>
+                    <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="Masukkan nama Anda" />
+                  </div>
+                  <div>
+                    <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                    <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="email@example.com" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">No. Telepon/WhatsApp</label>
+                  <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="+62 812 3456 7890" />
+                </div>
+
+                <div>
+                  <label for="subject" class="block text-sm font-medium text-gray-700 mb-2">Subjek</label>
+                  <select id="subject" name="subject" class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all bg-white">
+                    <option value="">Pilih subjek...</option>
+                    <option value="layanan">Informasi Layanan</option>
+                    <option value="program">Program & Pelatihan</option>
+                    <option value="produk">Produk & Pemesanan</option>
+                    <option value="kerjasama">Kerjasama & Kemitraan</option>
+                    <option value="beasiswa">Program Beasiswa</option>
+                    <option value="lainnya">Lainnya</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Pesan</label>
+                  <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all resize-none" placeholder="Tuliskan pesan Anda..."></textarea>
+                </div>
+
+                <button type="submit" class="w-full px-8 py-4 bg-primary text-white font-bold rounded-xl hover:bg-green-700 transition-colors shadow-lg shadow-primary/20">
+                  Kirim Pesan
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 text-center">Lokasi Kami</h2>
+        <div class="bg-gray-200 rounded-2xl overflow-hidden h-96">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3954.5!2d112.8797573!3d-7.6835265!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7cfa79700137b%3A0xbd709797a4aa9019!2sUniversitas%20Nahdlatul%20Ulama%20Pasuruan!5e0!3m2!1sid!2sid!4v1707000000000!5m2!1sid!2sid" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Lokasi UNU Pasuruan"
+            class="w-full h-full"
+          ></iframe>
+        </div>
+        <div class="mt-4 text-center">
+          <a href="https://www.google.com/maps/place/Universitas+Nahdlatul+Ulama+Pasuruan/@-7.6835265,112.8797573,17z" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-primary hover:underline font-medium">
+            <MapPin size={18} />
+            Buka di Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick WhatsApp CTA -->
+  <section class="py-16 bg-gradient-to-r from-green-600 to-primary">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="max-w-3xl mx-auto text-center text-white">
+        <MessageCircle className="w-12 h-12 mx-auto mb-4 opacity-80" />
+        <h2 class="text-2xl font-bold mb-4">Butuh Respon Cepat?</h2>
+        <p class="text-green-100 mb-6">Hubungi kami langsung via WhatsApp untuk respon lebih cepat.</p>
+        <a href="https://wa.me/628131111700?text=Halo%20ITC%2C%20saya%20ingin%20bertanya%20tentang..." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-8 py-4 bg-white text-primary font-bold rounded-xl hover:bg-gray-100 transition-colors">
+          <MessageCircle size={20} />
+          Chat WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+</MainLayout>

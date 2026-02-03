@@ -1,16 +1,31 @@
 ---
 import MainLayout from '../layouts/MainLayout.astro';
 import Hero from '../components/Hero.astro';
-import { Award, Users, CheckCircle } from 'lucide-react';
+import { Lightbulb, Recycle, GraduationCap, Factory, FlaskConical, Accessibility } from 'lucide-react';
 
 const stats = [
-    { label: "Sertifikat Terbit", value: "2,500+", icon: Award },
-    { label: "Asesor Kompeten", value: "45+", icon: Users },
-    { label: "Skema Tersedia", value: "12", icon: CheckCircle },
+    { label: "Fokus Inovasi", value: "4+", description: "Pilar Teknologi Inklusif" },
+    { label: "Layanan Inti", value: "5", description: "Divisi Operasional" },
+    { label: "Mitra Industri", value: "10+", description: "Kolaborasi Aktif" },
+];
+
+const pillars = [
+    { icon: Accessibility, title: 'Aksesibilitas', description: 'Memastikan teknologi dapat diakses oleh semua kalangan tanpa hambatan.' },
+    { icon: Lightbulb, title: 'Desain Universal', description: 'Merancang produk yang dapat digunakan oleh sebanyak mungkin orang.' },
+    { icon: FlaskConical, title: 'Teknologi Asistif', description: 'Mengembangkan alat bantu untuk meningkatkan kemampuan pengguna.' },
+    { icon: GraduationCap, title: 'Inklusi Digital', description: 'Membuka akses digital bagi masyarakat kurang beruntung.' },
+];
+
+const services = [
+    { icon: FlaskConical, title: 'Pusat Kajian Inklusif', description: 'Melakukan penelitian untuk mengidentifikasi kebutuhan teknologi inklusif dan mengembangkan standar desain.' },
+    { icon: Factory, title: 'Rekayasa Teknologi', description: 'Merancang dan mengembangkan prototipe produk teknologi berdasarkan hasil kajian.' },
+    { icon: Accessibility, title: 'Aksesibilitas Teknologi', description: 'Menguji teknologi untuk memastikan produk dapat diakses oleh pengguna sasaran.' },
+    { icon: Lightbulb, title: 'Inkubasi Startup', description: 'Mendukung pengembangan startup dengan pembiayaan, fasilitas, dan jaringan pemasaran.' },
+    { icon: Recycle, title: 'Sustainability Service', description: 'Layanan pendampingan (maintenance) bagi startup hingga mampu mandiri.' },
 ];
 ---
 
-<MainLayout title="Beranda - LSP ITC UNU">
+<MainLayout title="Beranda - ITC UNU Pasuruan" description="Inclusive Technology Centre - Pusat inovasi teknologi inklusif UNU Pasuruan">
 	<Hero />
     
     <!-- Stats Section -->
@@ -19,49 +34,240 @@ const stats = [
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 {stats.map((stat) => (
                     <div class="p-8 rounded-2xl bg-white border border-gray-100 shadow-xl shadow-gray-200/50 hover:border-primary/20 hover:shadow-2xl hover:shadow-primary/5 transition-all text-center group">
-                        <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-green-50 text-primary mb-6 shadow-sm group-hover:scale-110 group-hover:bg-primary group-hover:text-white transition-all duration-300">
-                            <stat.icon size={32} />
-                        </div>
                         <h3 class="text-4xl font-extrabold text-gray-900 mb-2">{stat.value}</h3>
-                        <p class="text-gray-500 font-medium">{stat.label}</p>
+                        <p class="text-primary font-semibold mb-1">{stat.label}</p>
+                        <p class="text-gray-500 text-sm">{stat.description}</p>
                     </div>
                 ))}
             </div>
         </div>
     </section>
 
-    <!-- Why Choose Us / Features -->
+    <!-- 4 Pillars of Inclusive Technology -->
     <section class="py-24 bg-gray-50">
         <div class="container mx-auto px-4 md:px-6">
             <div class="text-center max-w-2xl mx-auto mb-16">
-                <h2 class="text-3xl font-bold text-gray-900 mb-4 tracking-tight">Mengapa Sertifikasi di LSP ITC UNU?</h2>
-                <p class="text-gray-500 text-lg">Kami menjamin proses asesmen yang objektif, transparan, dan dapat dipertanggungjawabkan sesuai standar BNSP.</p>
+                <span class="text-primary font-semibold text-sm uppercase tracking-wider">Filosofi Kami</span>
+                <h2 class="text-3xl font-bold text-gray-900 mt-2 mb-4 tracking-tight">4 Pilar Teknologi Inklusif</h2>
+                <p class="text-gray-500 text-lg">Pendekatan ITC dalam mewujudkan teknologi yang dapat diakses dan bermanfaat bagi semua kalangan.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                {pillars.map((pillar) => (
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-lg hover:border-primary/20 transition-all group">
+                        <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center text-primary mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+                            <pillar.icon size={24} />
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">{pillar.title}</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">{pillar.description}</p>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Divisi Section -->
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-primary font-semibold text-sm uppercase tracking-wider">Divisi & Layanan</span>
+                <h2 class="text-3xl font-bold text-gray-900 mt-2 mb-4 tracking-tight">Struktur Operasional ITC</h2>
+                <p class="text-gray-500 text-lg">Layanan terintegrasi dari kajian hingga keberlanjutan untuk mendukung inovasi teknologi inklusif.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {services.map((service) => (
+                    <div class="bg-gray-50 p-8 rounded-2xl hover:bg-white hover:shadow-xl hover:shadow-gray-200/50 border border-transparent hover:border-gray-100 transition-all">
+                        <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center text-primary mb-6">
+                            <service.icon size={24} />
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
+                        <p class="text-gray-500 leading-relaxed">{service.description}</p>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Highlights -->
+    <section class="py-24 bg-gradient-to-br from-primary to-green-700 text-white">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-green-200 font-semibold text-sm uppercase tracking-wider">Program Unggulan</span>
+                <h2 class="text-3xl font-bold mt-2 mb-4 tracking-tight">Inovasi & Dampak Nyata</h2>
+                <p class="text-green-100 text-lg">Program-program ITC yang berfokus pada solusi nyata untuk masyarakat dan lingkungan.</p>
             </div>
             
             <div class="grid md:grid-cols-3 gap-8">
-                <!-- Feature 1 -->
-                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
-                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center text-primary mb-6">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path><path d="m9 12 2 2 4-4"></path></svg>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Lisensi BNSP</h3>
-                    <p class="text-gray-500 leading-relaxed">Seluruh skema sertifikasi telah terlisensi oleh Badan Nasional Sertifikasi Profesi (BNSP) dan diakui secara nasional.</p>
+                <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/20 hover:bg-white/20 transition-colors">
+                    <Recycle className="w-10 h-10 mb-4" />
+                    <h3 class="text-xl font-bold mb-3">Waste Management</h3>
+                    <p class="text-green-100 text-sm leading-relaxed mb-4">Pengolahan sampah organik menjadi Maggot (BSF), Pupuk, dan Biogas dengan konsep Circular Economy.</p>
+                    <a href="/program#waste-management" class="text-white font-semibold text-sm hover:underline">Pelajari lebih lanjut →</a>
                 </div>
-                 <!-- Feature 2 -->
-                 <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
-                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center text-primary mb-6">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-check"><circle cx="9" cy="7" r="4"/><path d="M10 15H6a4 4 0 0 0-4 4v2"/><path d="m21.7 16.4-4 4-2.3-2.3"/></svg>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Asesor Kompeten</h3>
-                    <p class="text-gray-500 leading-relaxed">Didukung oleh asesor yang memiliki sertifikat kompetensi teknis dan metodologi yang berpengalaman.</p>
+                <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/20 hover:bg-white/20 transition-colors">
+                    <GraduationCap className="w-10 h-10 mb-4" />
+                    <h3 class="text-xl font-bold mb-3">Pelatihan & Edukasi</h3>
+                    <p class="text-green-100 text-sm leading-relaxed mb-4">Bootcamp, inkubasi untuk pemuda marginal, dan pelatihan Next Generation Skill (Coding & AI).</p>
+                    <a href="/program#pelatihan" class="text-white font-semibold text-sm hover:underline">Pelajari lebih lanjut →</a>
                 </div>
-                 <!-- Feature 3 -->
-                 <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
-                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center text-primary mb-6">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout-grid"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900 mb-3">Fasilitas Lengkap</h3>
-                    <p class="text-gray-500 leading-relaxed">Tempat Uji Kompetensi (TUK) dengan peralatan standar industri terkini untuk hasil maksimal.</p>
+                <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/20 hover:bg-white/20 transition-colors">
+                    <Factory className="w-10 h-10 mb-4" />
+                    <h3 class="text-xl font-bold mb-3">Produk & Bisnis</h3>
+                    <p class="text-green-100 text-sm leading-relaxed mb-4">Hilirisasi riset menjadi produk B2B dan B2C: Biogas, Pupuk, Maggot, dan produk kesehatan.</p>
+                    <a href="/produk" class="text-white font-semibold text-sm hover:underline">Lihat produk →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kolaborasi Gallery Section -->
+    <section class="py-24 bg-gray-50">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-primary font-semibold text-sm uppercase tracking-wider">Kemitraan</span>
+                <h2 class="text-3xl font-bold text-gray-900 mt-2 mb-4 tracking-tight">Kolaborasi</h2>
+                <p class="text-gray-500 text-lg">Galeri dokumentasi kerjasama dan kemitraan ITC dengan berbagai pihak untuk mewujudkan teknologi inklusif.</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                <div class="aspect-[4/3] overflow-hidden rounded-2xl group cursor-pointer">
+                    <img src="/images/hero/Kolab1.png" alt="Kolaborasi 1" class="kolab-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-index="0" />
+                </div>
+                <div class="aspect-[4/3] overflow-hidden rounded-2xl group cursor-pointer">
+                    <img src="/images/hero/Kolab2.png" alt="Kolaborasi 2" class="kolab-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-index="1" />
+                </div>
+                <div class="aspect-[4/3] overflow-hidden rounded-2xl group cursor-pointer">
+                    <img src="/images/hero/Kolab3.png" alt="Kolaborasi 3" class="kolab-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-index="2" />
+                </div>
+                <div class="aspect-[4/3] overflow-hidden rounded-2xl group cursor-pointer">
+                    <img src="/images/hero/Kolab4.png" alt="Kolaborasi 4" class="kolab-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-index="3" />
+                </div>
+                <div class="aspect-[4/3] overflow-hidden rounded-2xl group cursor-pointer">
+                    <img src="/images/hero/Kolab5.png" alt="Kolaborasi 5" class="kolab-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-index="4" />
+                </div>
+                <div class="aspect-[4/3] overflow-hidden rounded-2xl group cursor-pointer">
+                    <img src="/images/hero/Kolab6.png" alt="Kolaborasi 6" class="kolab-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-index="5" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kolaborasi Modal -->
+    <div id="kolab-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-sm">
+        <button id="kolab-modal-close" class="absolute top-4 right-4 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+        <button id="kolab-modal-prev" class="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <button id="kolab-modal-next" class="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+        <img id="kolab-modal-image" src="" alt="Full size image" class="max-w-[90vw] max-h-[90vh] object-contain rounded-lg" />
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 text-white/70 text-sm" id="kolab-modal-counter"></div>
+    </div>
+
+    <script>
+        // Kolaborasi Modal
+        const kolabModal = document.getElementById('kolab-modal');
+        const kolabModalImage = document.getElementById('kolab-modal-image') as HTMLImageElement;
+        const kolabModalClose = document.getElementById('kolab-modal-close');
+        const kolabModalPrev = document.getElementById('kolab-modal-prev');
+        const kolabModalNext = document.getElementById('kolab-modal-next');
+        const kolabModalCounter = document.getElementById('kolab-modal-counter');
+        const kolabImgElements = document.querySelectorAll('.kolab-img');
+        const kolabImages = [
+            '/images/hero/Kolab1.png',
+            '/images/hero/Kolab2.png',
+            '/images/hero/Kolab3.png',
+            '/images/hero/Kolab4.png',
+            '/images/hero/Kolab5.png',
+            '/images/hero/Kolab6.png'
+        ];
+        const totalKolabImages = kolabImages.length;
+        let kolabModalIndex = 0;
+
+        function openKolabModal(index: number) {
+            kolabModalIndex = index;
+            if (kolabModal && kolabModalImage) {
+                kolabModal.classList.remove('hidden');
+                kolabModal.classList.add('flex');
+                kolabModalImage.src = kolabImages[kolabModalIndex];
+                if (kolabModalCounter) {
+                    kolabModalCounter.textContent = `${kolabModalIndex + 1} / ${totalKolabImages}`;
+                }
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeKolabModal() {
+            if (kolabModal) {
+                kolabModal.classList.add('hidden');
+                kolabModal.classList.remove('flex');
+                document.body.style.overflow = '';
+            }
+        }
+
+        function updateKolabModal() {
+            if (kolabModalImage) {
+                kolabModalImage.src = kolabImages[kolabModalIndex];
+            }
+            if (kolabModalCounter) {
+                kolabModalCounter.textContent = `${kolabModalIndex + 1} / ${totalKolabImages}`;
+            }
+        }
+
+        kolabImgElements.forEach((img, index) => {
+            img.addEventListener('click', () => openKolabModal(index));
+        });
+
+        kolabModalClose?.addEventListener('click', closeKolabModal);
+
+        kolabModalPrev?.addEventListener('click', () => {
+            kolabModalIndex = (kolabModalIndex - 1 + totalKolabImages) % totalKolabImages;
+            updateKolabModal();
+        });
+
+        kolabModalNext?.addEventListener('click', () => {
+            kolabModalIndex = (kolabModalIndex + 1) % totalKolabImages;
+            updateKolabModal();
+        });
+
+        kolabModal?.addEventListener('click', (e) => {
+            if (e.target === kolabModal) {
+                closeKolabModal();
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (!kolabModal?.classList.contains('hidden')) {
+                if (e.key === 'Escape') closeKolabModal();
+                if (e.key === 'ArrowLeft') {
+                    kolabModalIndex = (kolabModalIndex - 1 + totalKolabImages) % totalKolabImages;
+                    updateKolabModal();
+                }
+                if (e.key === 'ArrowRight') {
+                    kolabModalIndex = (kolabModalIndex + 1) % totalKolabImages;
+                    updateKolabModal();
+                }
+            }
+        });
+    </script>
+
+    <!-- CTA Section -->
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Bergabung Bersama Kami</h2>
+                <p class="text-gray-500 text-lg mb-8 max-w-2xl mx-auto">Mari berkolaborasi untuk menciptakan teknologi yang inklusif dan berdampak sosial bagi masyarakat Indonesia.</p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="/kontak" class="px-8 py-4 bg-primary text-white font-bold rounded-xl shadow-lg shadow-primary/20 hover:shadow-primary/30 hover:-translate-y-1 transition-all">
+                        Hubungi Kami
+                    </a>
+                    <a href="/program" class="px-8 py-4 bg-gray-100 text-gray-700 font-bold rounded-xl hover:bg-gray-200 transition-all">
+                        Lihat Program
+                    </a>
                 </div>
             </div>
         </div>

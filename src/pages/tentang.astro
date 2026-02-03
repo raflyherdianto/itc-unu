@@ -1,65 +1,233 @@
 ---
 import MainLayout from '../layouts/MainLayout.astro';
+import { Target, Rocket, Building2, Users, Accessibility, Lightbulb, Smartphone, Globe } from 'lucide-react';
 ---
 
-<MainLayout title="Tentang Kami - LSP ITC UNU">
+<MainLayout title="Tentang ITC - Inclusive Technology Centre" description="Profil, Visi Misi, dan Struktur Organisasi ITC UNU Pasuruan">
   <!-- Hero Section -->
-  <section class="py-20 bg-white">
+  <section id="profil" class="py-20 bg-white">
     <div class="container mx-auto px-4 md:px-6">
-      <div class="max-w-3xl mx-auto text-center mb-16">
-        <h1 class="text-4xl font-bold text-gray-900 mb-6">Tentang LSP ITC UNU</h1>
-        <p class="text-lg text-gray-500 leading-relaxed">
-          Lembaga Sertifikasi Profesi (LSP) ITC UNU adalah lembaga pelaksana sertifikasi kompetensi profesi yang telah mendapatkan lisensi dari BNSP. Kami berkomitmen untuk menjamin mutu kompetensi tenaga kerja di bidang teknologi informasi dan komunikasi.
-        </p>
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-12">
+          <span class="text-primary font-semibold text-sm uppercase tracking-wider">Tentang Kami</span>
+          <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mt-2 mb-6">Inclusive Technology Centre</h1>
+          <p class="text-lg text-gray-500 leading-relaxed max-w-3xl mx-auto">
+            ITC adalah Badan Otonom di bawah Universitas Nahdlatul Ulama Pasuruan yang diresmikan oleh Ketua Umum PBNU Dr. (HC). KH. Yahya Cholil Staquf. Kami menjembatani teknologi inklusif, dampak sosial, dan kolaborasi industri berkelanjutan di Asia Tenggara.
+          </p>
+        </div>
+
+        <!-- Peresmian Image -->
+        <div class="mb-12">
+          <div class="rounded-2xl overflow-hidden shadow-xl">
+            <img 
+              src="/images/hero/Peresmian%20ITC%20UNU.jpeg" 
+              alt="Peresmian ITC UNU oleh Ketua Umum PBNU" 
+              class="w-full h-auto object-cover"
+            />
+          </div>
+          <p class="text-center text-sm text-gray-500 mt-4">Peresmian Inclusive Technology Centre oleh Ketua Umum PBNU Dr. (HC). KH. Yahya Cholil Staquf</p>
+        </div>
+
+        <!-- Info Cards -->
+        <div class="grid md:grid-cols-2 gap-6 mt-12">
+          <div class="bg-gradient-to-br from-primary to-green-700 p-8 rounded-2xl text-white">
+            <Building2 className="w-10 h-10 mb-4 opacity-80" />
+            <h3 class="text-xl font-bold mb-2">Lembaga Resmi</h3>
+            <p class="text-green-100 text-sm leading-relaxed">Badan Otonom di bawah naungan Universitas Nahdlatul Ulama Pasuruan dengan dukungan penuh PBNU.</p>
+          </div>
+          <div class="bg-gray-900 p-8 rounded-2xl text-white">
+            <Globe className="w-10 h-10 mb-4 opacity-80" />
+            <h3 class="text-xl font-bold mb-2">Visi Regional</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">Menjadi pusat inovasi teknologi inklusif terkemuka di Asia Tenggara dengan dampak sosial nyata.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 Pillars Philosophy -->
+  <section class="py-20 bg-gray-50">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-primary font-semibold text-sm uppercase tracking-wider">Filosofi</span>
+        <h2 class="text-3xl font-bold text-gray-900 mt-2 mb-4">4 Pilar Teknologi Inklusif</h2>
+        <p class="text-gray-500">Pendekatan kami dalam mewujudkan teknologi yang dapat diakses dan bermanfaat bagi semua kalangan.</p>
+      </div>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 text-center hover:shadow-lg transition-shadow">
+          <div class="w-14 h-14 bg-green-100 rounded-xl flex items-center justify-center text-primary mx-auto mb-4">
+            <Accessibility className="w-7 h-7" />
+          </div>
+          <h3 class="font-bold text-gray-900 mb-2">Aksesibilitas</h3>
+          <p class="text-gray-500 text-sm">Memastikan teknologi dapat diakses oleh semua kalangan tanpa hambatan.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 text-center hover:shadow-lg transition-shadow">
+          <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center text-blue-600 mx-auto mb-4">
+            <Lightbulb className="w-7 h-7" />
+          </div>
+          <h3 class="font-bold text-gray-900 mb-2">Desain Universal</h3>
+          <p class="text-gray-500 text-sm">Merancang produk yang dapat digunakan oleh sebanyak mungkin orang.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 text-center hover:shadow-lg transition-shadow">
+          <div class="w-14 h-14 bg-purple-100 rounded-xl flex items-center justify-center text-purple-600 mx-auto mb-4">
+            <Smartphone className="w-7 h-7" />
+          </div>
+          <h3 class="font-bold text-gray-900 mb-2">Teknologi Asistif</h3>
+          <p class="text-gray-500 text-sm">Mengembangkan alat bantu untuk meningkatkan kemampuan pengguna.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 text-center hover:shadow-lg transition-shadow">
+          <div class="w-14 h-14 bg-orange-100 rounded-xl flex items-center justify-center text-orange-600 mx-auto mb-4">
+            <Globe className="w-7 h-7" />
+          </div>
+          <h3 class="font-bold text-gray-900 mb-2">Inklusi Digital</h3>
+          <p class="text-gray-500 text-sm">Membuka akses digital bagi masyarakat kurang beruntung.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Vision Mission -->
-  <section class="py-20 bg-gray-50">
+  <section id="visi-misi" class="py-20 bg-white">
     <div class="container mx-auto px-4 md:px-6">
-      <div class="grid md:grid-cols-2 gap-12">
-        <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
-            <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center gap-3">
-                <span class="w-2 h-8 bg-primary rounded-full"></span> Visi
-            </h2>
-            <p class="text-gray-600 text-lg">
-                Menjadi lembaga sertifikasi profesi yang independen, terpercaya, dan profesional dalam menjamin mutu kompetensi tenaga kerja di tingkat nasional maupun internasional.
-            </p>
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-primary font-semibold text-sm uppercase tracking-wider">Arah & Tujuan</span>
+        <h2 class="text-3xl font-bold text-gray-900 mt-2 mb-4">Visi & Misi</h2>
+      </div>
+      
+      <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <div class="bg-gradient-to-br from-green-50 to-white p-8 rounded-2xl border border-green-100">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-white">
+              <Target className="w-6 h-6" />
+            </div>
+            <h2 class="text-2xl font-bold text-gray-900">Visi</h2>
+          </div>
+          <p class="text-gray-600 text-lg leading-relaxed">
+            Menjadi pusat kajian, pelatihan, dan pendidikan profesional bidang teknologi inklusi yang unggul didukung kerjasama industri yang kuat.
+          </p>
         </div>
-        <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
-            <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center gap-3">
-                <span class="w-2 h-8 bg-blue-500 rounded-full"></span> Misi
-            </h2>
-            <ul class="space-y-3 text-gray-600">
-                <li class="flex items-start gap-2">
-                    <span class="mt-1.5 w-2 h-2 bg-blue-500 rounded-full"></span>
-                    <span>Menyelenggarakan sertifikasi kompetensi yang objektif dan transparan.</span>
-                </li>
-                <li class="flex items-start gap-2">
-                    <span class="mt-1.5 w-2 h-2 bg-blue-500 rounded-full"></span>
-                    <span>Mengembangkan skema sertifikasi sesuai kebutuhan industri.</span>
-                </li>
-                <li class="flex items-start gap-2">
-                    <span class="mt-1.5 w-2 h-2 bg-blue-500 rounded-full"></span>
-                    <span>Menjamin mutu proses asesmen sesuai standar BNSP.</span>
-                </li>
-            </ul>
+        <div class="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl border border-blue-100">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center text-white">
+              <Rocket className="w-6 h-6" />
+            </div>
+            <h2 class="text-2xl font-bold text-gray-900">Misi</h2>
+          </div>
+          <ul class="space-y-4 text-gray-600">
+            <li class="flex items-start gap-3">
+              <span class="mt-2 w-2 h-2 bg-blue-500 rounded-full shrink-0"></span>
+              <span>Meningkatkan kemampuan lembaga secara profesional dalam bidang teknologi inklusif.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-2 w-2 h-2 bg-blue-500 rounded-full shrink-0"></span>
+              <span>Menerapkan IPTEK inklusi untuk menyelesaikan masalah bangsa.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-2 w-2 h-2 bg-blue-500 rounded-full shrink-0"></span>
+              <span>Menjadi solusi bagi kesenjangan sosial melalui teknologi dan inovasi.</span>
+            </li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
 
-    <!-- Org Structure (Simplified) -->
-    <section class="py-20 bg-white">
-        <div class="container mx-auto px-4 md:px-6 text-center">
-            <h2 class="text-3xl font-bold text-gray-900 mb-12">Struktur Organisasi</h2>
-            <div class="max-w-4xl mx-auto">
-                <div class="border-2 border-dashed border-gray-200 rounded-3xl p-8 flex items-center justify-center h-64 bg-gray-50">
-                    <p class="text-gray-400 font-medium">Bagan Struktur Organisasi LSP ITC UNU</p>
-                    <!-- Actual image would go here -->
-                </div>
+  <!-- Org Structure -->
+  <section id="struktur" class="py-20 bg-gray-50">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-primary font-semibold text-sm uppercase tracking-wider">Organisasi</span>
+        <h2 class="text-3xl font-bold text-gray-900 mt-2 mb-4">Struktur Organisasi</h2>
+        <p class="text-gray-500">ITC dipimpin oleh Direktur yang bertanggung jawab kepada Rektor, dibantu oleh koordinator profesional.</p>
+      </div>
+      
+      <div class="max-w-5xl mx-auto">
+        <!-- Org Chart -->
+        <div class="flex flex-col items-center">
+          <!-- Rektor -->
+          <div class="bg-gray-900 text-white px-8 py-4 rounded-xl text-center">
+            <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">Bertanggung Jawab Kepada</p>
+            <p class="font-bold text-lg">Rektor UNU Pasuruan</p>
+          </div>
+          
+          <!-- Vertical Line -->
+          <div class="w-px h-10 bg-gray-300"></div>
+          
+          <!-- Direktur -->
+          <div class="bg-primary text-white px-12 py-6 rounded-2xl text-center shadow-lg shadow-primary/20">
+            <p class="text-xs text-green-200 uppercase tracking-wider mb-1">Pimpinan</p>
+            <p class="font-bold text-xl">Direktur ITC</p>
+          </div>
+          
+          <!-- Vertical Line to Branch -->
+          <div class="w-px h-10 bg-gray-300"></div>
+          
+          <!-- Horizontal Line -->
+          <div class="hidden md:block w-[80%] h-px bg-gray-300"></div>
+          
+          <!-- Vertical Lines to each coordinator (desktop) -->
+          <div class="hidden md:flex w-[80%] justify-between">
+            <div class="w-px h-6 bg-gray-300"></div>
+            <div class="w-px h-6 bg-gray-300"></div>
+            <div class="w-px h-6 bg-gray-300"></div>
+            <div class="w-px h-6 bg-gray-300"></div>
+            <div class="w-px h-6 bg-gray-300"></div>
+          </div>
+          
+          <!-- Koordinator Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-4 w-full mt-4 md:mt-0">
+            <div class="bg-white p-5 rounded-xl border border-gray-200 text-center hover:border-primary/30 hover:shadow-lg transition-all">
+              <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center text-primary mx-auto mb-3">
+                <Users className="w-6 h-6" />
+              </div>
+              <p class="font-semibold text-gray-900 text-sm leading-tight">Koordinator</p>
+              <p class="text-primary text-xs mt-1">Pusat Kajian Inklusif</p>
             </div>
+            <div class="bg-white p-5 rounded-xl border border-gray-200 text-center hover:border-primary/30 hover:shadow-lg transition-all">
+              <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center text-blue-600 mx-auto mb-3">
+                <Users className="w-6 h-6" />
+              </div>
+              <p class="font-semibold text-gray-900 text-sm leading-tight">Koordinator</p>
+              <p class="text-blue-600 text-xs mt-1">Rekayasa Teknologi</p>
+            </div>
+            <div class="bg-white p-5 rounded-xl border border-gray-200 text-center hover:border-primary/30 hover:shadow-lg transition-all">
+              <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center text-purple-600 mx-auto mb-3">
+                <Users className="w-6 h-6" />
+              </div>
+              <p class="font-semibold text-gray-900 text-sm leading-tight">Koordinator</p>
+              <p class="text-purple-600 text-xs mt-1">Aksesibilitas Teknologi</p>
+            </div>
+            <div class="bg-white p-5 rounded-xl border border-gray-200 text-center hover:border-primary/30 hover:shadow-lg transition-all">
+              <div class="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center text-orange-600 mx-auto mb-3">
+                <Users className="w-6 h-6" />
+              </div>
+              <p class="font-semibold text-gray-900 text-sm leading-tight">Koordinator</p>
+              <p class="text-orange-600 text-xs mt-1">Inkubasi Startup</p>
+            </div>
+            <div class="bg-white p-5 rounded-xl border border-gray-200 text-center hover:border-primary/30 hover:shadow-lg transition-all">
+              <div class="w-12 h-12 bg-teal-100 rounded-xl flex items-center justify-center text-teal-600 mx-auto mb-3">
+                <Users className="w-6 h-6" />
+              </div>
+              <p class="font-semibold text-gray-900 text-sm leading-tight">Koordinator</p>
+              <p class="text-teal-600 text-xs mt-1">Layanan Berkelanjutan</p>
+            </div>
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="max-w-3xl mx-auto text-center">
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">Tertarik Berkolaborasi?</h2>
+        <p class="text-gray-500 mb-6">Hubungi kami untuk informasi lebih lanjut tentang program dan layanan ITC.</p>
+        <a href="/kontak" class="inline-flex px-6 py-3 bg-primary text-white font-semibold rounded-xl hover:bg-green-700 transition-colors">
+          Hubungi Kami
+        </a>
+      </div>
+    </div>
+  </section>
 </MainLayout>
