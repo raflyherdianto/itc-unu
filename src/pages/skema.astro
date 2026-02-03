@@ -1,0 +1,42 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import { BookOpen } from 'lucide-react';
+
+const schemes = [
+  { id: 1, title: "Teknisi Jaringan Madya", code: "TJKT-01", units: 8 },
+  { id: 2, title: "Junior Web Developer", code: "RPL-02", units: 10 },
+  { id: 3, title: "Desainer Grafis Muda", code: "DKV-03", units: 6 },
+  { id: 4, title: "Network Administrator", code: "TJKT-04", units: 12 },
+  { id: 5, title: "IT Support Specialist", code: "TJKT-05", units: 5 },
+  { id: 6, title: "Office Executive", code: "MPLB-06", units: 4 },
+];
+---
+
+<MainLayout title="Skema Sertifikasi - LSP ITC UNU">
+  <section class="py-20 bg-gray-50">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <h1 class="text-4xl font-bold text-gray-900 mb-4">Skema Sertifikasi</h1>
+        <p class="text-gray-500 text-lg">Pilih skema sertifikasi yang sesuai dengan kompetensi dan jenjang karir Anda.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {schemes.map(scheme => (
+          <div class="bg-white rounded-2xl border border-gray-100 p-8 hover:shadow-lg hover:border-primary/20 transition-all group cursor-pointer">
+            <div class="w-12 h-12 bg-green-50 rounded-lg flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+              <BookOpen size={24} />
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-2">{scheme.title}</h3>
+            <div class="flex items-center gap-4 text-sm text-gray-500 mb-6">
+              <span class="bg-gray-100 px-2 py-1 rounded">Kode: {scheme.code}</span>
+              <span>{scheme.units} Unit Kompetensi</span>
+            </div>
+            <button class="w-full py-3 border border-primary text-primary font-bold rounded-lg hover:bg-primary hover:text-white transition-colors">
+              Lihat Detail
+            </button>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</MainLayout>

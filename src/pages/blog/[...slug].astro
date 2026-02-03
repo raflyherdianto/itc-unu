@@ -1,0 +1,44 @@
+---
+import { getCollection } from 'astro:content';
+import MainLayout from '../../layouts/MainLayout.astro';
+
+export async function getStaticPaths() {
+	const posts = await getCollection('blog');
+	return posts.map((post) => ({
+		params: { slug: post.slug },
+		props: post,
+	}));
+}
+
+const post = Astro.props;
+const { Content } = await post.render();
+---
+
+<MainLayout title={`${post.data.title} - LSP ITC UNU`}>
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="max-w-3xl mx-auto">
+                <a href="/blog" class="inline-flex items-center text-primary font-medium hover:underline mb-8">
+                    &larr; Kembali ke Blog
+                </a>
+                
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">{post.data.title}</h1>
+                
+                <div class="flex items-center gap-4 text-gray-500 mb-12 pb-8 border-b border-gray-100">
+                    <div class="flex items-center gap-2">
+                         <span class="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center text-xs font-bold text-gray-600">AD</span>
+                         <span>{post.data.author}</span>
+                    </div>
+                    <span>•</span>
+                    <time datetime={post.data.pubDate.toISOString()}>
+                        {post.data.pubDate.toLocaleDateString('id-ID', { year: 'numeric', month: 'long', day: 'numeric' })}
+                    </time>
+                </div>
+
+                <article class="prose prose-lg prose-green mx-auto focus:outline-none">
+                    <Content />
+                </article>
+            </div>
+        </div>
+    </section>
+</MainLayout>

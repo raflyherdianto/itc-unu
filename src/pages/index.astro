@@ -1,0 +1,69 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import Hero from '../components/Hero.astro';
+import { Award, Users, CheckCircle } from 'lucide-react';
+
+const stats = [
+    { label: "Sertifikat Terbit", value: "2,500+", icon: Award },
+    { label: "Asesor Kompeten", value: "45+", icon: Users },
+    { label: "Skema Tersedia", value: "12", icon: CheckCircle },
+];
+---
+
+<MainLayout title="Beranda - LSP ITC UNU">
+	<Hero />
+    
+    <!-- Stats Section -->
+    <section class="py-20 bg-white relative z-20 -mt-8">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                {stats.map((stat) => (
+                    <div class="p-8 rounded-2xl bg-white border border-gray-100 shadow-xl shadow-gray-200/50 hover:border-primary/20 hover:shadow-2xl hover:shadow-primary/5 transition-all text-center group">
+                        <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-green-50 text-primary mb-6 shadow-sm group-hover:scale-110 group-hover:bg-primary group-hover:text-white transition-all duration-300">
+                            <stat.icon size={32} />
+                        </div>
+                        <h3 class="text-4xl font-extrabold text-gray-900 mb-2">{stat.value}</h3>
+                        <p class="text-gray-500 font-medium">{stat.label}</p>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us / Features -->
+    <section class="py-24 bg-gray-50">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4 tracking-tight">Mengapa Sertifikasi di LSP ITC UNU?</h2>
+                <p class="text-gray-500 text-lg">Kami menjamin proses asesmen yang objektif, transparan, dan dapat dipertanggungjawabkan sesuai standar BNSP.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center text-primary mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path><path d="m9 12 2 2 4-4"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Lisensi BNSP</h3>
+                    <p class="text-gray-500 leading-relaxed">Seluruh skema sertifikasi telah terlisensi oleh Badan Nasional Sertifikasi Profesi (BNSP) dan diakui secara nasional.</p>
+                </div>
+                 <!-- Feature 2 -->
+                 <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center text-primary mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-check"><circle cx="9" cy="7" r="4"/><path d="M10 15H6a4 4 0 0 0-4 4v2"/><path d="m21.7 16.4-4 4-2.3-2.3"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Asesor Kompeten</h3>
+                    <p class="text-gray-500 leading-relaxed">Didukung oleh asesor yang memiliki sertifikat kompetensi teknis dan metodologi yang berpengalaman.</p>
+                </div>
+                 <!-- Feature 3 -->
+                 <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center text-primary mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout-grid"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Fasilitas Lengkap</h3>
+                    <p class="text-gray-500 leading-relaxed">Tempat Uji Kompetensi (TUK) dengan peralatan standar industri terkini untuk hasil maksimal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</MainLayout>

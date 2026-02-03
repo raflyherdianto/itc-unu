@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #139611;
+  --color-secondary: #FFFFFF;
+  --color-accent: #F9FAFB;
+  --font-sans: 'Inter', sans-serif;
+}
+
+html,
+body {
+  @apply antialiased text-gray-900 bg-secondary;
+  font-family: var(--font-sans);
+}

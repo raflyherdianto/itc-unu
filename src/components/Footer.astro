@@ -1,0 +1,44 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="bg-gray-50 border-t border-gray-100 pt-16 pb-8">
+  <div class="container mx-auto px-4 md:px-6">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+      <div class="col-span-1 md:col-span-2">
+        <div class="flex items-center gap-2 mb-4">
+          <div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white font-bold">
+            LSP
+          </div>
+          <span class="font-bold text-xl text-gray-900">ITC UNU</span>
+        </div>
+        <p class="text-gray-500 mb-6 max-w-sm">
+          Lembaga Sertifikasi Profesi yang berkomitmen mencetak tenaga profesional yang kompeten dan berintegritas.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="font-bold text-gray-900 mb-4">Tautan</h3>
+        <ul class="space-y-3">
+          <li><a href="/skema" class="text-gray-500 hover:text-primary transition-colors">Skema Sertifikasi</a></li>
+          <li><a href="/prosedur" class="text-gray-500 hover:text-primary transition-colors">Prosedur Pendaftaran</a></li>
+          <li><a href="/verifikasi" class="text-gray-500 hover:text-primary transition-colors">Verifikasi Sertifikat</a></li>
+          <li><a href="/tentang" class="text-gray-500 hover:text-primary transition-colors">Tentang Kami</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-bold text-gray-900 mb-4">Kontak</h3>
+        <ul class="space-y-3">
+          <li class="text-gray-500">info@lsp-itcunu.ac.id</li>
+          <li class="text-gray-500">+62 812 3456 7890</li>
+          <li class="text-gray-500">Jl. Contoh No. 123, Kota</li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="border-t border-gray-200 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-gray-400 text-sm">© {year} LSP ITC UNU. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
